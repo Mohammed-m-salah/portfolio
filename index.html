@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed | Flutter Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cursor Glow Effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Particles Background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>M<span class="logo-dot">.</span>S<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-link active">الرئيسية</a></li>
+                <li><a href="#about" class="nav-link">من أنا</a></li>
+                <li><a href="#skills" class="nav-link">المهارات</a></li>
+                <li><a href="#projects" class="nav-link">المشاريع</a></li>
+                <li><a href="#contact" class="nav-link">تواصل معي</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting" data-animate="fade-up">مرحباً، أنا</p>
+                <h1 class="hero-name" data-animate="fade-up" data-delay="100">
+                    محمد صلاح
+                </h1>
+                <div class="hero-title-wrapper" data-animate="fade-up" data-delay="200">
+                    <span class="hero-title-label">أنا</span>
+                    <span class="hero-title typewriter" id="typewriter"></span>
+                    <span class="typewriter-cursor">|</span>
+                </div>
+                <p class="hero-description" data-animate="fade-up" data-delay="300">
+                    مطور تطبيقات موبايل متخصص في Flutter، أبني تطبيقات احترافية بتصميم جذاب وأداء عالي
+                </p>
+                <div class="hero-buttons" data-animate="fade-up" data-delay="400">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>مشاريعي</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span>تواصل معي</span>
+                    </a>
+                </div>
+                <div class="hero-social" data-animate="fade-up" data-delay="500">
+                    <a href="https://github.com/Mohammed-m-salah" target="_blank" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/mohammed-salah-a328b0256/" target="_blank" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://wa.me/+972593491615" target="_blank" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://t.me/mo7ammed_majed" target="_blank" class="social-link" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+                </div>
+            </div>
+            <div class="hero-visual" data-animate="fade-left">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-border"></div>
+                    <img src="profile.png" alt="محمد صلاح" class="hero-image">
+                </div>
+                <div class="floating-badge badge-1">
+                    <i class="fab fa-flutter"></i>
+                    <span>Flutter</span>
+                </div>
+                <div class="floating-badge badge-2">
+                    <i class="fab fa-dart-lang"></i>
+                    <span>Dart</span>
+                </div>
+                <div class="floating-badge badge-3">
+                    <i class="fas fa-fire"></i>
+                    <span>Firebase</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span>اسحب للأسفل</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">&lt;من أنا /&gt;</span>
+                <h2 class="section-title">نبذة عني</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image" data-animate="fade-right">
+                    <div class="about-image-card">
+                        <img src="profile.png" alt="محمد صلاح" class="about-img">
+                        <div class="experience-badge">
+                            <span class="exp-number">+2</span>
+                            <span class="exp-text">سنوات خبرة</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text" data-animate="fade-left">
+                    <h3>مطور تطبيقات Flutter</h3>
+                    <p>
+                        أنا محمد صلاح، مطور تطبيقات موبايل متخصص في Flutter و Dart.
+                        طالب علوم حاسوب شغوف ببناء تطبيقات احترافية تجمع بين التصميم الجذاب والأداء العالي.
+                    </p>
+                    <p>
+                        أعمل على تطوير تطبيقات متكاملة باستخدام أحدث التقنيات مثل Firebase و Supabase
+                        مع التركيز على تجربة المستخدم وجودة الكود.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">مشروع مكتمل</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">عميل سعيد</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="2">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">سنة خبرة</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">
+                        <span>تواصل معي</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">&lt;المهارات /&gt;</span>
+                <h2 class="section-title">مهاراتي التقنية</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid" data-animate="fade-up" data-delay="200">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter">
+                    </div>
+                    <h4>Flutter</h4>
+                    <div class="skill-bar"><div class="skill-progress" data-width="90%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart">
+                    </div>
+                    <h4>Dart</h4>
+                    <div class="skill-bar"><div class="skill-progress" data-width="88%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase">
+                    </div>
+                    <h4>Firebase</h4>
+                    <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="Supabase">
+                    </div>
+                    <h4>Supabase</h4>
+                    <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+                    </div>
+                    <h4>Git</h4>
+                    <div class="skill-bar"><div class="skill-progress" data-width="82%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma">
+                    </div>
+                    <h4>UI/UX</h4>
+                    <div class="skill-bar"><div class="skill-progress" data-width="75%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-database" style="font-size: 2.5rem; color: #4479A1;"></i>
+                    </div>
+                    <h4>MySQL</h4>
+                    <div class="skill-bar"><div class="skill-progress" data-width="78%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-cogs" style="font-size: 2.5rem; color: #6C63FF;"></i>
+                    </div>
+                    <h4>REST APIs</h4>
+                    <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">&lt;المشاريع /&gt;</span>
+                <h2 class="section-title">أعمالي المميزة</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">مجموعة من المشاريع التي عملت عليها بشغف واحترافية</p>
+            </div>
+            <div class="projects-grid" data-animate="fade-up" data-delay="200">
+
+                <!-- Project Card 1 - nwDlivre -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-slider" data-slider>
+                            <div class="slider-track">
+                                <img src="project1-slide2.jpg" alt="واجهة الخريطة والخدمات">
+                                <img src="project1-slide3.jpg" alt="الأجرة والرحلات والملف الشخصي">
+                                <img src="project1-slide1.jpg" alt="تسجيل الدخول واختيار الدور">
+                            </div>
+                            <div class="slider-dots">
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <button class="slider-btn slider-prev"><i class="fas fa-chevron-right"></i></button>
+                            <button class="slider-btn slider-next"><i class="fas fa-chevron-left"></i></button>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Mohammed-m-salah" target="_blank" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+                                <a href="https://wa.me/+972593491615" target="_blank" class="project-link" title="تواصل للعرض"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-badge">مميز</div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Supabase</span>
+                            <span class="tag">Google Maps</span>
+                            <span class="tag">Provider</span>
+                        </div>
+                        <h3 class="project-title">nwDlivre - توصيل وتنقل</h3>
+                        <p class="project-description">
+                            منصة متكاملة للتوصيل والتنقل تدعم عدة أدوار: الراكب، السائق، مندوب التوصيل. تشمل تتبع مباشر على الخريطة، محفظة رقمية، نظام دفع MyFatoorah، مكالمات صوتية، ودعم العربية والإنجليزية
+                        </p>
+                        <div class="project-footer">
+                            <div class="project-tech">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" title="Flutter">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="Supabase" title="Supabase">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" title="Firebase">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" alt="Google Maps" title="Google Maps">
+                            </div>
+                            <a href="https://wa.me/+972593491615" target="_blank" class="project-more">التفاصيل <i class="fas fa-arrow-left"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 - Wisaal App -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-image-placeholder">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Mohammed-m-salah" target="_blank" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+                                <a href="https://wa.me/+972593491615" target="_blank" class="project-link" title="تواصل للعرض"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-badge">مميز</div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Supabase</span>
+                            <span class="tag">GetX</span>
+                            <span class="tag">Zego Call</span>
+                        </div>
+                        <h3 class="project-title">Wisaal - تواصل اجتماعي</h3>
+                        <p class="project-description">
+                            تطبيق تواصل اجتماعي متكامل يشبه واتساب، يدعم الدردشة الفورية، رسائل صوتية، مكالمات صوتية، مجموعات، مشاركة الصور والملفات، مع دعم العمل بدون إنترنت والمزامنة التلقائية
+                        </p>
+                        <div class="project-footer">
+                            <div class="project-tech">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" title="Flutter">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="Supabase" title="Supabase">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" title="Firebase">
+                            </div>
+                            <a href="https://wa.me/+972593491615" target="_blank" class="project-more">التفاصيل <i class="fas fa-arrow-left"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 - E-commerce App -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-slider" data-slider>
+                            <div class="slider-track">
+                                <img src="ecom-slide1.png" alt="الصفحة الرئيسية - المنتجات والتصنيفات">
+                                <img src="ecom-slide2.png" alt="سلة المشتريات">
+                                <img src="ecom-slide3.png" alt="الملف الشخصي والإعدادات">
+                            </div>
+                            <div class="slider-dots">
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <button class="slider-btn slider-prev"><i class="fas fa-chevron-right"></i></button>
+                            <button class="slider-btn slider-next"><i class="fas fa-chevron-left"></i></button>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Mohammed-m-salah/E-commerce-App" target="_blank" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">GetX</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">Material 3</span>
+                        </div>
+                        <h3 class="project-title">E-Commerce App - متجر إلكتروني</h3>
+                        <p class="project-description">
+                            تطبيق متجر إلكتروني متكامل مع تصفح المنتجات، تصنيفات، سلة مشتريات، نظام دفع، ملف شخصي، تسجيل بـ Google، ودعم الوضع الداكن والفاتح
+                        </p>
+                        <div class="project-footer">
+                            <div class="project-tech">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" title="Flutter">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" title="Firebase">
+                            </div>
+                            <a href="https://github.com/Mohammed-m-salah/E-commerce-App" target="_blank" class="project-more">GitHub <i class="fas fa-arrow-left"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">&lt;تواصل /&gt;</span>
+                <h2 class="section-title">تواصل معي</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">هل لديك مشروع؟ دعنا نعمل معاً!</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info" data-animate="fade-right">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>البريد الإلكتروني</h4>
+                            <a href="mailto:mohammed20mh1@gmail.com">mohammed20mh1@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <h4>واتساب</h4>
+                            <a href="https://wa.me/+972593491615" target="_blank">+972 59 349 1615</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>الموقع</h4>
+                            <span>فلسطين - غزة</span>
+                        </div>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="https://github.com/Mohammed-m-salah" target="_blank" class="contact-social-link"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/mohammed-salah-a328b0256/" target="_blank" class="contact-social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://t.me/mo7ammed_majed" target="_blank" class="contact-social-link"><i class="fab fa-telegram-plane"></i></a>
+                        <a href="#" class="contact-social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" data-animate="fade-left" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="الاسم الكامل" required>
+                        <label for="name"><i class="fas fa-user"></i></label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+                        <label for="email"><i class="fas fa-envelope"></i></label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder="الموضوع">
+                        <label for="subject"><i class="fas fa-tag"></i></label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="رسالتك..." required></textarea>
+                        <label for="message"><i class="fas fa-comment-dots"></i></label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>إرسال الرسالة</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#hero" class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>M<span class="logo-dot">.</span>S<span class="logo-bracket">/&gt;</span>
+                </a>
+                <p class="footer-text">صُنع بـ <span class="heart">&hearts;</span> بواسطة محمد صلاح &copy; 2026</p>
+                <div class="footer-socials">
+                    <a href="https://github.com/Mohammed-m-salah" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/mohammed-salah-a328b0256/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://t.me/mo7ammed_majed" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
