@@ -45,6 +45,12 @@ const translations = {
         'project.playstore_title': 'حمّل التطبيق من Google Play',
         'project.website': 'زيارة الموقع',
         'project.website_title': 'زيارة الموقع التعريفي',
+        'project.live': 'جرّب الموقع',
+        'project.live_title': 'جرّب الموقع مباشرة',
+        'saj.title': 'SAJ صاج - موقع طلب برغر',
+        'saj.desc': 'موقع لمطعم سماش برغر بتصميم حديث (مشروع شخصي): أنيميشن مع السكرول يعرض مراحل تحضير البرغر، أداة «اصنع برغرك» بمعاينة حية وحساب السعر، سلة طلبات، وإرسال الطلب على واتساب مع الطلب المسبق حسب الدوام',
+        'vshape.title': 'V-Shape - وجبات صحية',
+        'vshape.desc': 'تطبيق وجبات صحية ومتابعة النظام الغذائي لعميل في السعودية: اشتراكات وجبات بأيام توصيل وعنوان لكل يوم، متابعة السعرات والعناصر الغذائية، تحديد العنوان على الخريطة، والدفع بمدى وفيزا وماستركارد. شاركت في تطويره ضمن فريق العمل',
         'shella.title': 'Shella Food - متجر متعدد التجار',
         'shella.desc': 'تطبيق عميل لمنصّة توصيل متعدّدة التجار تجمع عدة وحدات: مطاعم، بقالة، صيدلية، ومتاجر إلكترونية وطرود. يشمل سلة شراء ودفع MyFatoorah، محفظة إلكترونية، تتبّع الطلبات على الخريطة، إشعارات فورية، ودعم كامل للعربية والإنجليزية',
         'nw.title': 'nwDlivre - توصيل وتنقل',
@@ -64,8 +70,12 @@ const translations = {
         'form.email': 'البريد الإلكتروني',
         'form.subject': 'الموضوع',
         'form.message': 'رسالتك...',
-        'form.submit': 'إرسال الرسالة',
-        'form.sent': 'تم الإرسال!',
+        'form.submit': 'إرسال عبر واتساب',
+        'form.sent': 'فتحنا واتساب، اضغط إرسال هناك',
+        'form.hint': 'سيفتح واتساب ورسالتك جاهزة، فقط اضغط إرسال.',
+        'wa.hello': 'مرحباً محمد، أنا',
+        'wa.email': 'البريد',
+        'wa.subject': 'الموضوع',
         'footer.made': 'صُنع بـ',
         'footer.by': 'بواسطة محمد صلاح © 2026'
     },
@@ -114,6 +124,12 @@ const translations = {
         'project.playstore_title': 'Download the app on Google Play',
         'project.website': 'Visit Website',
         'project.website_title': 'Visit the landing website',
+        'project.live': 'Try it live',
+        'project.live_title': 'Try the live website',
+        'saj.title': 'SAJ - Burger Ordering Website',
+        'saj.desc': 'A modern smash-burger restaurant website (personal project): a scroll-driven animation of how the burger is made, a "build your own burger" tool with a live preview and pricing, a cart, and WhatsApp checkout with pre-ordering by opening hours.',
+        'vshape.title': 'V-Shape - Healthy Meals',
+        'vshape.desc': 'A healthy-meals and diet-tracking app for a Saudi client: meal subscriptions with chosen delivery days and an address per day, calorie and macro tracking, map-based address picking, and payment via Mada, Visa and Mastercard. Built as part of the development team.',
         'shella.title': 'Shella Food - Multi-Vendor Store',
         'shella.desc': 'A customer app for a multi-vendor delivery platform combining several modules: restaurants, groceries, pharmacy, e-commerce and parcels. Includes a cart with MyFatoorah payment, an e-wallet, live order tracking on the map, push notifications, and full Arabic/English support.',
         'nw.title': 'nwDlivre - Delivery & Mobility',
@@ -133,8 +149,12 @@ const translations = {
         'form.email': 'Email',
         'form.subject': 'Subject',
         'form.message': 'Your message...',
-        'form.submit': 'Send Message',
-        'form.sent': 'Sent!',
+        'form.submit': 'Send via WhatsApp',
+        'form.sent': 'WhatsApp opened, tap send there',
+        'form.hint': 'WhatsApp will open with your message ready. Just tap send.',
+        'wa.hello': "Hi Mohammed, I'm",
+        'wa.email': 'Email',
+        'wa.subject': 'Subject',
         'footer.made': 'Made with',
         'footer.by': 'by Mohammed Salah © 2026'
     }
@@ -352,18 +372,29 @@ document.querySelectorAll('[data-slider]').forEach(slider => {
     autoSlide = setInterval(() => goTo(current + 1), 4000);
 });
 
-// ===== Contact Form =====
+// ===== Contact Form → WhatsApp =====
+const WHATSAPP_NUMBER = '972593491615';
 document.getElementById('contactForm').addEventListener('submit', (e) => {
     e.preventDefault();
+    const t = translations[currentLang];
+    const val = id => document.getElementById(id).value.trim();
+    const lines = [`${t['wa.hello']} ${val('name')}`, `${t['wa.email']}: ${val('email')}`];
+    if (val('subject')) lines.push(`${t['wa.subject']}: ${val('subject')}`);
+    lines.push('', val('message'));
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
+    // ('noopener' would make window.open return null, so detach the opener by hand)
+    const win = window.open(url, '_blank');
+    if (win) win.opener = null;
+    else window.location.href = url; // popup blocked: open WhatsApp in this tab
+
     const btn = e.target.querySelector('button');
     const originalHTML = btn.innerHTML;
-    btn.innerHTML = `<i class="fas fa-check"></i> <span>${translations[currentLang]['form.sent']}</span>`;
+    btn.innerHTML = `<i class="fas fa-check"></i> <span>${t['form.sent']}</span>`;
     btn.style.background = 'linear-gradient(135deg, #10b981 0%, #059669 100%)';
     setTimeout(() => {
         btn.innerHTML = originalHTML;
         btn.style.background = '';
-        e.target.reset();
-    }, 3000);
+    }, 4000);
 });
 
 // ===== Smooth scroll for all anchor links =====
